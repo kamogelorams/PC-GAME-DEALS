@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PC Game Deals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>PC Game Deals</h1>
+
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search by title…" aria-label="Search games">
+      <label>
+        <input id="sale-only" type="checkbox"> Only show games on sale
+      </label>
+    </div>
+
+    <p id="summary"></p>
+    <ul id="deal-list"></ul>
+  </main>
+
+  <script src="deals.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
